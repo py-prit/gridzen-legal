@@ -1,0 +1,6 @@
+title: Gridzen
+description: Legal pages for the Gridzen mobile puzzle app
+theme: jekyll-theme-minimal
+permalink: /:slug/
+exclude:
+  - README.md
